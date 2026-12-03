@@ -148,10 +148,10 @@ dependencies {
     // For all intends and purposes: You can treat this dependency as if it is a normal library you would use.
     implementation "net.neoforged:neoforge:${neo_version}"
 
-    implementation "maven.modrinth:glitchcore:${glitchcore_version}"
-    implementation "maven.modrinth:tough-as-nails:${tough_as_nails_version}"
+    implementation "maven.modrinth:glitchcore:POAebwFo"
+    implementation "maven.modrinth:tough-as-nails:UEvvcLc2"
     implementation "maven.modrinth:jade:${jade_version}"
-    implementation "maven.modrinth:appleskin:${appleskin_version}"
+    implementation "maven.modrinth:appleskin:slnk1Qah"
 
     localRuntime "mezz.jei:jei-${minecraft_version}-neoforge:${jei_version}"
 }
