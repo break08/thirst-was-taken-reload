@@ -1,0 +1,65 @@
+modLoader="javafml" #mandatory
+# A version range to match for said mod loader - for regular FML @Mod it will be the FML version. This is currently 2.
+loaderVersion="${loader_version_range}" #mandatory
+license="${mod_license}"
+
+issueTrackerURL="https://github.com/break08/thirst-was-taken-reload/issues"
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+
+displayURL="https://www.curseforge.com/minecraft/mc-mods/thirst-was-taken-reload"
+logoFile="thirst-was-reclaimed.png"
+credits="Credit to mlus for Thirst Was Reclaimed project ! Cold Sweat, Create, Farmer's Delight and all the mods' sources that helped me actually program this."
+authors="${mod_authors}"
+
+# The description text for the mod (multi line!) (#mandatory)
+description='''${mod_description}'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+
+[[accessTransformers]]
+file="META-INF/accesstransformer.cfg"
+
+# The coremods config file path is not configurable and is always loaded from META-INF/coremods.json
+
+[[dependencies.thirst]]
+modId="neoforge"
+# The type of the dependency. Can be one of "required", "optional", "incompatible" or "discouraged" (case insensitive).
+# 'required' requires the mod to exist, 'optional' does not
+# 'incompatible' will prevent the game from loading when the mod exists, and 'discouraged' will show a warning
+type="required"
+# Optional field describing why the dependency is required or why it is incompatible
+# reason="..."
+# The version range of the dependency
+versionRange="${neo_version_range}"
+# An ordering relationship for the dependency.
+# BEFORE - This mod is loaded BEFORE the dependency
+# AFTER - This mod is loaded AFTER the dependency
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.thirst]]
+modId="minecraft"
+type="required"
+versionRange="${minecraft_version_range}"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.thirst]]
+modId="appleskin"
+type="optional"
+versionRange="[3.0.9,)"
+ordering="AFTER"
+side="CLIENT"
+
+[[dependencies.thirst]]
+modId="jade"
+type="optional"
+versionRange="[26.1,)"
+ordering="AFTER"
+side="BOTH"
+

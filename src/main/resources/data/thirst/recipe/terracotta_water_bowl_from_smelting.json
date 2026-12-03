@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:smelting",
-  "category": "misc",
-  "ingredient": "thirst:terracotta_water_bowl",
-  "result": "thirst:terracotta_water_bowl",
-  "experience": 0.35,
-  "cookingtime": 200
-}

@@ -1,0 +1,15 @@
+
+{
+  "type": "neoforge:add_table",
+  "conditions":
+  [
+    {
+      "condition": "thirst:loot_config"
+    },
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/simple_dungeon"
+    }
+  ],
+  "table": "thirst:chests/simple_dungeon_fr"
+}

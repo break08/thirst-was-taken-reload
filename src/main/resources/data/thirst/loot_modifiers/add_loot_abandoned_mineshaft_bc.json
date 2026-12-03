@@ -1,0 +1,14 @@
+{
+  "type": "neoforge:add_table",
+  "conditions":
+  [
+    {
+      "condition": "thirst:loot_config"
+    },
+    {
+      "condition": "neoforge:loot_table_id",
+      "loot_table_id": "minecraft:chests/abandoned_mineshaft"
+    }
+  ],
+  "table": "thirst:chests/abandoned_mineshaft_bc"
+}
